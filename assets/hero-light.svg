@@ -4,7 +4,7 @@
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.46;0.52;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
     <text x="28" y="84" font-size="64" font-weight="700" letter-spacing="0.5" fill="#111113">fruge365</text>
-    <text x="30" y="124" font-size="14" letter-spacing="4.5" fill="#71717A">FRONTEND ENGINEER · FULL-STACK · TOOLING</text>
+    <text x="30" y="124" font-size="14" letter-spacing="4.5" fill="#71717A">AI FULL-STACK · ENGINEERING · OPS · GROWTH</text>
     <line x1="30" y1="150" x2="30" y2="150" stroke="#E4E4E7" stroke-width="1">
       <animate attributeName="x2" from="30" to="612" dur="1.6s" fill="freeze"/>
     </line>
