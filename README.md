@@ -7,7 +7,12 @@ AI 全栈。前端出身，后端、嵌入式、部署上线、内容运营都�
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="技术栈" src="assets/stack-light.svg" width="100%">
+  <img alt="技术栈与方向" src="assets/stack-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="公开仓库 30 · 码龄 5 年 · 成就 4 枚 · 常驻项目 6 个" src="assets/stats-light.svg" width="100%">
 </picture>
 
 ## 主要在做
@@ -28,6 +33,11 @@ AI 全栈。前端出身，后端、嵌入式、部署上线、内容运营都�
 - 维护一些自己每天在用的小工具，顺手开源出去
 - 混技术社区，参加线下活动和分享，也帮人看代码、改问题
 - 折腾边缘设备，把语音、屏、传感器接进 AI 的工作流里
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/term-dark.svg">
+  <img alt="终端" src="assets/term-light.svg" width="100%">
+</picture>
 
 ## 开源（随手写的，不大）
 
