@@ -5,17 +5,10 @@
 
 AI 全栈。前端出身，后端、嵌入式、部署上线、内容运营都能自己顶上；喜欢折腾技术，也喜欢把人凑到一起做点事。
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Vue" src="https://img.shields.io/badge/Vue-41B883?style=flat-square&logo=vuedotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white">
-  <img alt="UniApp" src="https://img.shields.io/badge/UniApp-2B2B2B?style=flat-square">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="LLM" src="https://img.shields.io/badge/LLM-2B2B2B?style=flat-square">
-  <img alt="Agent" src="https://img.shields.io/badge/Agent-2B2B2B?style=flat-square">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="技术栈" src="assets/stack-light.svg" width="100%">
+</picture>
 
 ## 主要在做
 
@@ -23,6 +16,11 @@ AI 全栈。前端出身，后端、嵌入式、部署上线、内容运营都�
 - **全栈交付**：Vue / React / UniApp / 小程序写前端，Node 写服务，Docker + Nginx 自己上线
 - **运维**：Linux 服务器、反向代理、容器与开机自启、日志排查，一套线上环境一个人能扛住
 - **运营**：公众号、短视频、社区活动的策划和执行，能写能剪也能推
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bars-dark.svg">
+  <img alt="能力分布" src="assets/bars-light.svg" width="100%">
+</picture>
 
 ## 还在忙的事
 
